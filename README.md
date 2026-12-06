@@ -25,12 +25,38 @@ A human resources management app built as the final project for the React course
 * 🔄 Moving logo that takes you back to about page
 * ⬆️ Back to top button
 
+## 🛠️ Tech Stack
 
+**Frontend:** React, JavaScript, Vite, CSS, HTML, Axios, React Router, React Burger Menu
 
-
-
+**Backend:** [hrAppBackend](https://github.com/HuttunenBe/hrAppBackend)
 
 ---
+
+## 📦 Getting Started
+
+### 1. Clone the repository
+
+git clone https://github.com/HuttunenBe/hrApp.git
+cd hrApp
+
+### 2. Install dependencies
+
+npm install
+
+### 3. Start the backend
+
+Run the [backend](https://github.com/HuttunenBe/hrAppBackend) following its README.
+
+Or use the local mock API with json-server:
+
+npm run server
+
+The mock API runs at `http://localhost:3005`.
+
+### 4. Start the frontend
+
+npm run dev
 
 
 ## 💻 What I learned 
@@ -51,10 +77,5 @@ I learned so much through this project. I got to experience what it’s like to 
 ---
 
 
-## 🛠️ Tech Stack
-* React 
-* JavaScript 
-* CSS
-* HTML
-* Backend files: https://github.com/HuttunenBe/hrAppBackend
+
 
